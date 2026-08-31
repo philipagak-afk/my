@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Birthday.exe 🎂</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <!-- Background effects -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+
+    <!-- Audio -->
+
+    <audio
+        id="birthday-music"
+        loop
+        preload="auto"
+    >
+        <source
+            src="/audio/youtdownloader.com will.i.am, Cody Wise - It’s My Birthday 128KBPS (1).mp4"
+            type="audio/mpeg"
+        >
+
+        Your browser does not support audio.
+    </audio>
+
+
+    <!-- Music button -->
+
+    <button
+        class="music-btn"
+        id="music-btn"
+    >
+        🎵 Music
+    </button>
+
+
+    <!-- Terminal -->
+
+    <main class="terminal">
+
+        <!-- Terminal header -->
+
+        <div class="terminal-header">
+
+            <div class="terminal-buttons">
+
+                <span class="terminal-dot close"></span>
+
+                <span class="terminal-dot minimize"></span>
+
+                <span class="terminal-dot maximize"></span>
+
+            </div>
+
+
+            <div class="terminal-title">
+                birthday@developer: ~
+            </div>
+
+        </div>
+
+
+        <!-- Terminal body -->
+
+        <div class="terminal-body">
+
+            <!-- Command -->
+
+            <div class="command-line">
+
+                <span class="prompt">
+                    >
+                </span>
+
+                <span id="command"></span>
+
+                <span class="cursor">
+                    _
+                </span>
+
+            </div>
+
+
+            <!-- Terminal output -->
+
+            <div id="output"></div>
+
+
+            <!-- Birthday message -->
+
+            <div
+                class="birthday-message"
+                id="birthday-message"
+            >
+
+                <div class="cake">
+                    🎂
+                </div>
+
+
+                <h1>
+                    🎉 HAPPY BIRTHDAY! 🎉
+                </h1>
+
+
+                <p>
+                    Another year.
+                </p>
+
+                <p>
+                    Another chapter.
+                </p>
+
+                <p>
+                    More memories to create.
+                </p>
+
+
+                <div class="divider">
+                    ─────────────────────
+                </div>
+
+
+                <p class="system-message">
+                    System status:
+                    <span>CELEBRATING 🎉</span>
+                </p>
+
+
+                <button
+                    class="celebrate-btn"
+                    id="celebrate-btn"
+                >
+                    $ celebrate
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <script src="/javascript/main.js"></script>
+
+</body>
+
+</html>
